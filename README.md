@@ -10,6 +10,11 @@ I turn repetitive business processes into working AI automations, and I stay wit
 - **Workflow automation**: n8n, APIs, webhooks and WhatsApp integrations
 - **End-to-end delivery**: assessment, solution design, development, rollout, training and production support
 
+## Demos
+
+**RAG reply suggestions**: finds related past answers to a customer message and suggests a reply for a person to review. Python, with fictional data.
+[Try it in your browser](https://troopersan.github.io/rag-reply-suggestions/) · [Code](https://github.com/Troopersan/rag-reply-suggestions)
+
 ## Recent work
 
 **Matte**, my own multi-user WhatsApp customer-service platform: shared inbox, automated flows and AI reply suggestions, in use by a paying client. I build it with Claude Code, with a staging environment, versioned releases and backups before every database change.
