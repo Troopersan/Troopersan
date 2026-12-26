@@ -17,7 +17,7 @@ I turn repetitive business processes into working AI automations, and I stay wit
 
 ## Recent work
 
-**Matte**, my own multi-user WhatsApp customer-service platform: shared inbox, automated flows and AI reply suggestions, in use by a paying client. I build it with Claude Code, with a staging environment, versioned releases and backups before every database change.
+**Matte**, my own multi-user WhatsApp customer-service platform: shared inbox, automated flows and AI reply suggestions, in use by the laboratory below. I build it with Claude Code, with a staging environment, versioned releases and backups before every database change.
 
 **Veterinary diagnostic laboratory**:
 - Process roadmap and WhatsApp rollout for the reception team
@@ -39,5 +39,5 @@ More than 15 years in technical support and systems administration in the United
 
 ## Availability
 
-Open to remote contract work as an AI Automation Consultant, AI Implementation Specialist or Solutions Engineer.
+Open to remote contract work as an AI Automation Developer, AI Implementation Specialist or Solutions Engineer.
 
