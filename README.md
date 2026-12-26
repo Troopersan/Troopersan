@@ -1,6 +1,6 @@
 # Hi, I'm Dalvir 👋
 
-**AI Automation Consultant** and founder of [Capture Soft](https://capturesoft.com.br), based in Brazil, working remotely.
+**AI Automation Developer** based in Brazil, working remotely.
 
 I turn repetitive business processes into working AI automations, and I stay with them until the team is using them.
 
@@ -37,8 +37,7 @@ More than 15 years in technical support and systems administration in the United
 
 **Languages:** Portuguese (native) and English (fluent).
 
-## Contact
+## Availability
 
 Open to remote contract work as an AI Automation Consultant, AI Implementation Specialist or Solutions Engineer.
 
-[LinkedIn](https://www.linkedin.com/in/dalvir-ferreira-da-silva-junior-67a9b4393) · [capturesoft.com.br](https://capturesoft.com.br)
